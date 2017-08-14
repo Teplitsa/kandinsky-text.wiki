@@ -24,5 +24,5 @@ lead=“”
 
 7. Внутри текстов если нужно вставить ссылку на страницу на сайте или картинку
 
-link="folder/file.md"
+link="folder/file.md"   
 img="file.jpg"
